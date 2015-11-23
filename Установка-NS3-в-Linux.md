@@ -23,7 +23,10 @@
 
 <a name="ubuntu14.04"/>
 ### Ubuntu 14.04
-1
+
+>sudo apt-get install python-dev python-pygccxml libgtk2.0-dev libxml2-dev sqlite3 libsqlite3-dev libgoocanvas-dev libgoocanvas-2.0-dev python-pygraphviz libgoocanvasmm-1.0-5 libgoocanvasmm-2.0-6 libgoocanvas3 libgoocanvas-dev python-pygoocanvas libgsl0-dev libopenmpi-dev gdb valgrind doxygen
+
+
 <a name="ubuntu 12.04"/>
 ### Ubuntu 12.04
 1
