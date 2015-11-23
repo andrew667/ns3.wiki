@@ -1,1 +1,3 @@
 Добро пожаловать на wiki по работе в сетевом симуляторе NS3. Цель проекта - моделирование беспроводных сетей с ячеистой топологией, модификация и доработка моделей движения узлов, протоколов маршрутизации трафика и других интересных вещей. Надеюсь, что модели, построенные в симуляторе найдут применение в реальной жизни. Планируется построение реальной сети из нескольких десятков подвижных узлов. Что из этого получится сложно сказать. Занимаюсь я этим делом уже несколько лет, но не сильно активно.
+
+ns-3 is a discrete-event network simulator for Internet systems, targeted primarily for research and educational use. ns-3 is free software, licensed under the GNU GPLv2 license, and is publicly available for research, development, and use.http://www.nsnam.org/
