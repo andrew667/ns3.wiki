@@ -1,6 +1,7 @@
-https://www.nsnam.org/developers/contributing-code/coding-style/
+https://www.nsnam.org/developers/contributing-code/coding-style/  
 Проверка с помощью check-style.py. Требуется установка пакета uncrustify
-В debian8 uncrustify отсутствует в репозитории
+В debian8 uncrustify отсутствует в репозитории  
+http://uncrustify.sourceforge.net/
 ```
 wget http://ftp.debian.org/debian/pool/main/u/uncrustify/uncrustify_0.59-2_amd64.deb
 dpkg -i uncrustify_0.59-2_amd64.deb
